@@ -574,6 +574,7 @@ jq.x86_64
 json-c.x86_64
 json-glib.x86_64
 jsoncpp.x86_64
+jxrlib.x86_64
 kaccounts-integration-qt6.x86_64
 kactivitymanagerd.x86_64
 kate-libs.x86_64
