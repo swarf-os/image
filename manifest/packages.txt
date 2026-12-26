@@ -542,6 +542,7 @@ hunspell-yi.noarch
 hunspell-zu.noarch
 hunspell.x86_64
 hwdata.noarch
+hwinfo-libs.x86_64
 i2c-tools.x86_64
 ibus-libs.x86_64
 icu-tzdata.noarch
@@ -574,6 +575,7 @@ jq.x86_64
 json-c.x86_64
 json-glib.x86_64
 jsoncpp.x86_64
+jxrlib.x86_64
 kaccounts-integration-qt6.x86_64
 kactivitymanagerd.x86_64
 kate-libs.x86_64
@@ -976,6 +978,7 @@ libwayland-egl.x86_64
 libwayland-server.x86_64
 libwbclient.x86_64
 libwebp.x86_64
+libx86emu.x86_64
 libxcb.x86_64
 libxcrypt.x86_64
 libxcvt.x86_64
